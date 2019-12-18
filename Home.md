@@ -15,10 +15,10 @@ The project has three threads:
 - Producing t-SNE maps of the distribution of different image features within subsets of the data
 - Generating images using the image dataset using generative adversarial networks
 ## Image Samples
-![t-SNE map of 1000 images from arXiv, organised by features extracted from VGG classifier](https://github.com/re-imaging/re-imaging/blob/master/figure/t-SNE/example-tSNE-grid-arxiv1001_1000.jpg)
+![t-SNE map of 1000 images from arXiv, organised by features extracted from VGG classifier](https://github.com/re-imaging/re-imaging/blob/master/figures/t-SNE/example-tSNE-grid-arxiv1001_1000.jpg)
 #### t-SNE map of 1000 images from arXiv, organised by features extracted from VGG classifier
 
-![t-SNE map of images with the primary category of cs.CV (computer science, computer vision) from 2012 from arXiv, organised by features extracted from VGG classifier](https://github.com/re-imaging/re-imaging/blob/master/figure/t-SNE/tSNE_cuda_cs.CV_2012_n2000_p50_2019-06-18_16-35-11.png)
+![t-SNE map of images with the primary category of cs.CV (computer science, computer vision) from 2012 from arXiv, organised by features extracted from VGG classifier](https://github.com/re-imaging/re-imaging/blob/master/figures/t-SNE/tSNE_cuda_cs.CV_2012_n2000_p50_2019-06-18_16-35-11.png)
 
 #### t-SNE map of images with the primary category of cs.CV (computer science, computer vision) from 2012 from arXiv, organised by features extracted from VGG classifier
 
