@@ -20,46 +20,42 @@ The project has three threads:
 ![Montage of 144 images sampled randomly from the entire arXiv image dataset, images
 have been resized to fit within a 240x240 pixel square. Here we see a diverse collection of images.
 Image credits.](https://github.com/re-imaging/re-imaging/blob/master/figures/montage/random_montage_144.jpg)
-#### Montage of 144 images sampled randomly from the entire arXiv image dataset, images
-have been resized to fit within a 240x240 pixel square. Here we see a diverse collection of images.
-[Image credits.](https://github.com/re-imaging/re-imaging/blob/master/methods/credits.org#montage-12x12-random)
+#### Montage of 144 images sampled randomly from the entire arXiv image dataset, images have been resized to fit within a 240x240 pixel square. Here we see a diverse collection of images.[Image credits.](https://github.com/re-imaging/re-imaging/blob/master/methods/credits.org#montage-12x12-random)
+
 
 ![Stackplot of image file extensions for all arXiv preprint submissions by year.](https://github.com/re-imaging/re-imaging/blob/master/figures/image-formats/extensions_stackplot_smaller_v4_legend_text.png)
 #### Stackplot of image file extensions for all arXiv preprint submissions by year.
 
-![Relative number of articles per arXiv primary category. Only categories with article counts
-> 1000 shown.](https://github.com/re-imaging/re-imaging/blob/master/figures/arxiv-cat-relativesize_2xsize.png)
-#### Relative number of articles per arXiv primary category. Only categories with article counts
-> 1000 shown.
+
+![Relative number of articles per arXiv primary category. Only categories with article counts > 1000 shown.](https://github.com/re-imaging/re-imaging/blob/master/figures/arxiv-cat-relativesize_2xsize.png)
+#### Relative number of articles per arXiv primary category. Only categories with article counts > 1000 shown.
+
 
 ![Percentage of articles published in a given category appearing in each year 1991-2018.](https://github.com/re-imaging/re-imaging/blob/master/figures/arxiv-primcat-percent-volume-per-year_2xsize.png)
 #### Percentage of articles published in a given category appearing in each year 1991-2018.
 
-![Number of images published per year in each category. Ordered by total images in a
-category, largest to smallest, top-left to bottom right. Top 16 categories only shown here.](https://github.com/re-imaging/re-imaging/blob/master/figures/average-images-per-paper/plot_images_cat_year_indax_shareY_top16_v2.png)
-#### Number of images published per year in each category. Ordered by total images in a
-category, largest to smallest, top-left to bottom right. Top 16 categories only shown here.
 
-![Average number of images per article by all arXiv categories and years of submission to
-2018. Y axis has been scaled to ignore outliers. Arranged in alphabetical order, refer to arXiv for a
-list of categories http://arxitics.com/help/categories.](https://github.com/re-imaging/re-imaging/blob/master/figures/average-images-per-paper/plot_average_images_articles_cat_year_yaxis-max32_01.png)
-#### Average number of images per article by all arXiv categories and years of submission to
-2018. Y axis has been scaled to ignore outliers. Arranged in alphabetical order, refer to arXiv for a
-list of categories http://arxitics.com/help/categories.
+![Number of images published per year in each category. Ordered by total images in a category, largest to smallest, top-left to bottom right. Top 16 categories only shown here.](https://github.com/re-imaging/re-imaging/blob/master/figures/average-images-per-paper/plot_images_cat_year_indax_shareY_top16_v2.png)
+#### Number of images published per year in each category. Ordered by total images in a category, largest to smallest, top-left to bottom right. Top 16 categories only shown here.
 
-![Ratio of diagram/sensor/mixed image classifications predicted using custom ternary
-classifier. Maximum of 2000 images sampled from any given category-year combination. Categories
-shown are hand selected.](https://github.com/re-imaging/re-imaging/blob/master/figures/ternary-classifier/plot_ternary_classifier_predictions_subset_mixed_crop.png)
-Ratio of diagram/sensor/mixed image classifications predicted using custom ternary
-classifier. Maximum of 2000 images sampled from any given category-year combination. Categories
-shown are hand selected.
+
+![Average number of images per article by all arXiv categories and years of submission to 2018. Y axis has been scaled to ignore outliers. Arranged in alphabetical order, refer to arXiv for a list of categories http://arxitics.com/help/categories.](https://github.com/re-imaging/re-imaging/blob/master/figures/average-images-per-paper/plot_average_images_articles_cat_year_yaxis-max32_01.png)
+#### Average number of images per article by all arXiv categories and years of submission to 2018. Y axis has been scaled to ignore outliers. Arranged in alphabetical order, refer to arXiv for a list of categories http://arxitics.com/help/categories.
+
+
+![Ratio of diagram/sensor/mixed image classifications predicted using custom ternary classifier. Maximum of 2000 images sampled from any given category-year combination. Categories shown are hand selected.](https://github.com/re-imaging/re-imaging/blob/master/figures/ternary-classifier/plot_ternary_classifier_predictions_subset_mixed_crop.png)
+Ratio of diagram/sensor/mixed image classifications predicted using custom ternary classifier. Maximum of 2000 images sampled from any given category-year combination. Categories shown are hand selected.
+
 
 ![t-SNE map of 1000 images from arXiv, organised by features extracted from VGG classifier](https://github.com/re-imaging/re-imaging/blob/master/figures/t-SNE/example-tSNE-grid-arxiv1001_1000.jpg)
 #### t-SNE map of 1000 images from arXiv, organised by features extracted from VGG classifier
 
+
 ![t-SNE map of images with the primary category of cs.CV (computer science, computer vision) from 2012 from arXiv, organised by features extracted from VGG classifier](https://github.com/re-imaging/re-imaging/blob/master/figures/t-SNE/tSNE_cuda_cs.CV_2012_n2000_p50_2019-06-18_16-35-11.png)
 
+
 #### t-SNE map of images with the primary category of cs.CV (computer science, computer vision) from 2012 from arXiv, organised by features extracted from VGG classifier
+
 
 ## Code
 Work in progress.
