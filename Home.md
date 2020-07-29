@@ -5,7 +5,8 @@ _Re-imaging the empirical_ is a research project investigating the visual cultur
 The project has three threads:
 - Tracing the genealogies and interrelations of images generated as a result of ML research
 - Developing a new theoretical framework for thinking changes in seeing, images, and perception in a culture(s) of ML
-- Investigating the role of artistic visual experimentation with ML as a space that reflexively foregrounds new ways of seeing and perceiving shaped by ML computation.  
+- Investigating the role of artistic visual experimentation with ML as a space that reflexively foregrounds new ways of seeing and perceiving shaped by ML computation.
+
 ## Project Outline
 #### Some of the steps in this process to date: 
 - Downloading and extracting the arXiv source dataset - see [arxiv_extract.sh](https://github.com/re-imaging/re-imaging/blob/master/arxiv-src-scripts/arxiv_extract.sh)
@@ -14,7 +15,45 @@ The project has three threads:
 - Running machine learning techniques such as image classification and dimensionality reduction across data
 - Producing t-SNE maps of the distribution of different image features within subsets of the data
 - Generating images using the image dataset using generative adversarial networks
+
 ## Image Samples
+![Montage of 144 images sampled randomly from the entire arXiv image dataset, images
+have been resized to fit within a 240x240 pixel square. Here we see a diverse collection of images.
+Image credits.](https://github.com/re-imaging/re-imaging/blob/master/figures/montage/random_montage_144.jpg)
+#### Montage of 144 images sampled randomly from the entire arXiv image dataset, images
+have been resized to fit within a 240x240 pixel square. Here we see a diverse collection of images.
+[Image credits.](https://github.com/re-imaging/re-imaging/blob/master/methods/credits.org#montage-12x12-random)
+
+![Stackplot of image file extensions for all arXiv preprint submissions by year.](https://github.com/re-imaging/re-imaging/blob/master/figures/image-formats/extensions_stackplot_smaller_v4_legend_text.png)
+#### Stackplot of image file extensions for all arXiv preprint submissions by year.
+
+![Relative number of articles per arXiv primary category. Only categories with article counts
+> 1000 shown.](https://github.com/re-imaging/re-imaging/blob/master/figures/arxiv-cat-relativesize_2xsize.png)
+#### Relative number of articles per arXiv primary category. Only categories with article counts
+> 1000 shown.
+
+![Percentage of articles published in a given category appearing in each year 1991-2018.](https://github.com/re-imaging/re-imaging/blob/master/figures/arxiv-primcat-percent-volume-per-year_2xsize.png)
+#### Percentage of articles published in a given category appearing in each year 1991-2018.
+
+![Number of images published per year in each category. Ordered by total images in a
+category, largest to smallest, top-left to bottom right. Top 16 categories only shown here.](https://github.com/re-imaging/re-imaging/blob/master/figures/average-images-per-paper/plot_images_cat_year_indax_shareY_top16_v2.png)
+#### Number of images published per year in each category. Ordered by total images in a
+category, largest to smallest, top-left to bottom right. Top 16 categories only shown here.
+
+![Average number of images per article by all arXiv categories and years of submission to
+2018. Y axis has been scaled to ignore outliers. Arranged in alphabetical order, refer to arXiv for a
+list of categories http://arxitics.com/help/categories.](https://github.com/re-imaging/re-imaging/blob/master/figures/average-images-per-paper/plot_average_images_articles_cat_year_yaxis-max32_01.png)
+#### Average number of images per article by all arXiv categories and years of submission to
+2018. Y axis has been scaled to ignore outliers. Arranged in alphabetical order, refer to arXiv for a
+list of categories http://arxitics.com/help/categories.
+
+![Ratio of diagram/sensor/mixed image classifications predicted using custom ternary
+classifier. Maximum of 2000 images sampled from any given category-year combination. Categories
+shown are hand selected.](https://github.com/re-imaging/re-imaging/blob/master/figures/ternary-classifier/plot_ternary_classifier_predictions_subset_mixed_crop.png)
+Ratio of diagram/sensor/mixed image classifications predicted using custom ternary
+classifier. Maximum of 2000 images sampled from any given category-year combination. Categories
+shown are hand selected.
+
 ![t-SNE map of 1000 images from arXiv, organised by features extracted from VGG classifier](https://github.com/re-imaging/re-imaging/blob/master/figures/t-SNE/example-tSNE-grid-arxiv1001_1000.jpg)
 #### t-SNE map of 1000 images from arXiv, organised by features extracted from VGG classifier
 
